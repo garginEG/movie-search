@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поиск фильмов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Поиск фильмов</h1>
+    
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Название фильма (на англ)...">
+      <button id="searchBtn">Искать</button>
+    </div>
+
+    <!-- Сюда будем вставлять карточки из JS -->
+    <div id="moviesGrid" class="movies-grid"></div>
+  </div>
+
+  <!-- type="module" нужен для работы import/export -->
+  <script type="module" src="app.js"></script> 
+</body>
+</html>
